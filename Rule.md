@@ -8,7 +8,7 @@
 > XA0004,Error,"//@*[name(.)='Visibility'][.='Collapsed'][not(parent::*/@*[local-name(.)='Name'])]","Name属性が無いタグのVisibility属性に""Collapsed""が指定されています。このコントロールは表示されない可能性があります。"
 
 表にすると、以下のようになります。<br />
-CSVフォーマットの理解が足りない開発者は、Microsoft Excelで編集することをお勧めします。
+CSVフォーマットが良く分からない場合は、Microsoft Excelで編集することをお勧めします。
 
 ID|Level|XPath|Message
 ---|---|---|---
